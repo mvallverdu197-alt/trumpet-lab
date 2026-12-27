@@ -1,0 +1,2251 @@
+{
+  "version": "1.0.0",
+  "books": [
+    {
+      "id": "arban-orti",
+      "title": "Arban — Mètode Complet (Rev. J. M. Ortí)",
+      "shortTitle": "Arban Ortí",
+      "expectedPages": 286,
+      "matchPatterns": [
+        "arban",
+        "orti",
+        "ortí",
+        "metodo completo",
+        "mètode"
+      ],
+      "excludePatterns": [
+        "arban iii",
+        "arban 3",
+        "escales",
+        "arban 2"
+      ],
+      "description": "1a i 2a Part completes + 14 Estudis Característics (p. 196)."
+    },
+    {
+      "id": "dossier-tecnica",
+      "title": "Dossier Tècnica Masterclass (Schlossberg, Cichowicz, Irons, Colin, Clarke)",
+      "shortTitle": "Dossier Masterclass",
+      "expectedPages": 66,
+      "matchPatterns": [
+        "dossier",
+        "masterclass",
+        "tecnica",
+        "tècnica"
+      ],
+      "excludePatterns": [],
+      "description": "5 mètodes en un: Schlossberg, Cichowicz A-J, Earl Irons 1-24, Colin Vol. 1 i Clarke 1-4."
+    },
+    {
+      "id": "cinco-semanas",
+      "title": "Benjamín Moreno — Cinco Semanas",
+      "shortTitle": "5 Semanes",
+      "expectedPages": 68,
+      "matchPatterns": [
+        "cinco",
+        "semanas",
+        "benjamin",
+        "benjamín",
+        "moreno",
+        "5 semanas"
+      ],
+      "excludePatterns": [],
+      "description": "Programa de 5 sessions setmanals (reordenat i auto-girat automàticament)."
+    },
+    {
+      "id": "benterfa",
+      "title": "Maurice Benterfa — El Punto de Vibración",
+      "shortTitle": "Benterfa",
+      "expectedPages": 60,
+      "matchPatterns": [
+        "benterfa",
+        "vibracion",
+        "vibración",
+        "punto"
+      ],
+      "excludePatterns": [],
+      "description": "1a i 2a part de musculació/vibració i bloc de notes pedals P1-P6."
+    },
+    {
+      "id": "escales-arban-2",
+      "title": "Escales Arban 2 (Ed. Leduc)",
+      "shortTitle": "Escales Arban 2",
+      "expectedPages": 26,
+      "matchPatterns": [
+        "escales",
+        "arban 2",
+        "arban2"
+      ],
+      "excludePatterns": [],
+      "description": "3a sèrie majors, concatenacions, menors M/H i modes pentàfons."
+    },
+    {
+      "id": "arban-3",
+      "title": "Arban III — 12 Estudis d'Estil",
+      "shortTitle": "Arban III",
+      "expectedPages": 10,
+      "matchPatterns": [
+        "arban iii",
+        "arban 3",
+        "arban3"
+      ],
+      "excludePatterns": [],
+      "description": "12 Estudis d'Estil (amb auto-gir de 90° a l'Estudi 10)."
+    }
+  ],
+  "pillars": [
+    {
+      "id": "so",
+      "name": "So, Aire i Embocadura",
+      "short": "So i Aire",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "flexibilitat",
+      "name": "Flexibilitat i Lligat",
+      "short": "Flexibilitat",
+      "color": "#a78bfa"
+    },
+    {
+      "id": "agilitat",
+      "name": "Dits, Agilitat i Tonalitats",
+      "short": "Agilitat",
+      "color": "#34d399"
+    },
+    {
+      "id": "picat",
+      "name": "Articulació i Picat",
+      "short": "Picat",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "estudis",
+      "name": "Estudis Finals (Bosses)",
+      "short": "Bosses",
+      "color": "#f43f5e"
+    }
+  ],
+  "keys": [
+    "Do",
+    "Sol",
+    "Re",
+    "La",
+    "Mi",
+    "Si",
+    "Fa#",
+    "Reb",
+    "Lab",
+    "Mib",
+    "Sib",
+    "Fa"
+  ],
+  "exercises": [
+    {
+      "id": "cich-ad",
+      "title": "Cichowicz Flow Studies — Grups A–D",
+      "pillar": "so",
+      "level": 1,
+      "role": "warmup",
+      "bookId": "dossier-tecnica",
+      "page": 11,
+      "endPage": 14,
+      "rotation": 0,
+      "defaultBpm": 54,
+      "minBpm": 48,
+      "maxBpm": 68,
+      "timeSig": "4/4",
+      "durationMin": 6,
+      "fatigue": 1,
+      "variations": [
+        "Lligat suau (mp)",
+        "Amb dinàmica crescendo-diminuendo"
+      ],
+      "note": "Flux d'aire continu, sense tallar entre notes. Regula el temps de blanca ~50-56.",
+      "restSec": 20,
+      "keysSupported": true
+    },
+    {
+      "id": "benterfa-1a",
+      "title": "Benterfa 1a Part — Ex. 1–7 (Punt de vibració)",
+      "pillar": "so",
+      "level": 1,
+      "role": "warmup",
+      "bookId": "benterfa",
+      "page": 7,
+      "endPage": 13,
+      "rotation": 0,
+      "defaultBpm": 60,
+      "minBpm": 52,
+      "maxBpm": 76,
+      "timeSig": "4/4",
+      "durationMin": 8,
+      "fatigue": 1,
+      "variations": [
+        "Lligat",
+        "Picat suau (Tou)",
+        "De l'última línia a la primera"
+      ],
+      "note": "Recol·loca la boquilla després de cada línia. Mantén l'orifici rodó i la gola oberta.",
+      "restSec": 25,
+      "keysSupported": false
+    },
+    {
+      "id": "schloss-long",
+      "title": "Schlossberg — Notes Llargues (Ex. 1–6)",
+      "pillar": "so",
+      "level": 1,
+      "role": "warmup",
+      "bookId": "dossier-tecnica",
+      "page": 1,
+      "endPage": 2,
+      "rotation": 0,
+      "defaultBpm": 60,
+      "minBpm": 50,
+      "maxBpm": 72,
+      "timeSig": "4/4",
+      "durationMin": 7,
+      "fatigue": 1,
+      "variations": [
+        "Normal",
+        "Amb bending de semitò a la 2a vegada"
+      ],
+      "note": "Molt lent. Centra l'afinació i relaxa el coll en baixar cap al registre greu.",
+      "restSec": 20,
+      "keysSupported": false
+    },
+    {
+      "id": "cich-eh",
+      "title": "Cichowicz Flow Studies — Grups E–H",
+      "pillar": "so",
+      "level": 2,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 15,
+      "endPage": 18,
+      "rotation": 0,
+      "defaultBpm": 64,
+      "minBpm": 56,
+      "maxBpm": 80,
+      "timeSig": "4/4",
+      "durationMin": 8,
+      "fatigue": 2,
+      "variations": [
+        "Lligat cantabile",
+        "Picat legato (du-du)"
+      ],
+      "note": "Extensió progressiva cap a l'agut sense apretar la boquilla; accelera la velocitat de l'aire.",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "benterfa-1b",
+      "title": "Benterfa 1a Part B — Ex. 8–15 (Musculació)",
+      "pillar": "so",
+      "level": 2,
+      "role": "main",
+      "bookId": "benterfa",
+      "page": 15,
+      "endPage": 23,
+      "rotation": 0,
+      "defaultBpm": 64,
+      "minBpm": 56,
+      "maxBpm": 84,
+      "timeSig": "4/4",
+      "durationMin": 12,
+      "fatigue": 3,
+      "variations": [
+        "Lligat",
+        "Picat pesante (Pam/Tou)",
+        "Lligat i picat altern"
+      ],
+      "note": "AVÍS BENTERFA: Després de completar la 1a part, cal deixar descansar el llavi abans de fer passatges forts.",
+      "restSec": 45,
+      "keysSupported": false
+    },
+    {
+      "id": "cich-ij",
+      "title": "Cichowicz Flow Studies — Grups I–J (Registre agut)",
+      "pillar": "so",
+      "level": 3,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 19,
+      "endPage": 20,
+      "rotation": 0,
+      "defaultBpm": 72,
+      "minBpm": 64,
+      "maxBpm": 88,
+      "timeSig": "4/4",
+      "durationMin": 8,
+      "fatigue": 3,
+      "variations": [
+        "Lligat en una respiració",
+        "Piano controlat"
+      ],
+      "note": "Mantén el mateix timbre des del greu fins a la nota cimera. Descansa bé entre línies.",
+      "restSec": 45,
+      "keysSupported": true
+    },
+    {
+      "id": "benterfa-pedals",
+      "title": "Benterfa — Notes Pedals (P1–P6)",
+      "pillar": "so",
+      "level": 2,
+      "role": "cooldown",
+      "bookId": "benterfa",
+      "page": 54,
+      "endPage": 59,
+      "rotation": 0,
+      "defaultBpm": 72,
+      "minBpm": 60,
+      "maxBpm": 132,
+      "timeSig": "4/4",
+      "durationMin": 6,
+      "fatigue": 1,
+      "variations": [
+        "P1–P2 (Lents, relaxació)",
+        "P3–P6 (Flux i agilitat fins al pedal)"
+      ],
+      "note": "Ideal com a warm-down o recuperació. Mantén la velocitat d'aire tant baixant com pujant.",
+      "restSec": 20,
+      "keysSupported": false
+    },
+    {
+      "id": "benterfa-2a",
+      "title": "Benterfa 2a Part — Ex. 16–32 (Columna d'aire)",
+      "pillar": "so",
+      "level": 3,
+      "role": "main",
+      "bookId": "benterfa",
+      "page": 28,
+      "endPage": 49,
+      "rotation": 0,
+      "defaultBpm": 72,
+      "minBpm": 60,
+      "maxBpm": 116,
+      "timeSig": "4/4",
+      "durationMin": 12,
+      "fatigue": 3,
+      "variations": [
+        "Emissió 'Pu' lligat",
+        "Picat regular",
+        "Accelerando fins al trino (Ex. 22)"
+      ],
+      "note": "El pas de nota a nota el fa la velocitat de la columna d'aire, mai la pressió del llavi.",
+      "restSec": 45,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-lligat-1",
+      "title": "Arban Lligat — Portamento i Terceres (Ex. 1–15)",
+      "pillar": "flexibilitat",
+      "level": 1,
+      "role": "warmup",
+      "bookId": "arban-orti",
+      "page": 42,
+      "endPage": 44,
+      "rotation": 0,
+      "defaultBpm": 72,
+      "minBpm": 60,
+      "maxBpm": 100,
+      "timeSig": "4/4",
+      "durationMin": 8,
+      "fatigue": 1,
+      "variations": [
+        "Ta-i lligat suau",
+        "Amb reguladors de dinàmica"
+      ],
+      "note": "Treballa el canvi de vocalització (a-i) amb la llengua com si xiulessis, sense moure la boquilla.",
+      "restSec": 25,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-lligat-2",
+      "title": "Arban Lligat — Posició Fixa (Ex. 16–23)",
+      "pillar": "flexibilitat",
+      "level": 1,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 45,
+      "endPage": 47,
+      "rotation": 0,
+      "defaultBpm": 76,
+      "minBpm": 64,
+      "maxBpm": 116,
+      "timeSig": "4/4",
+      "durationMin": 9,
+      "fatigue": 2,
+      "variations": [
+        "Negres i corxeres (16-18)",
+        "Tresets i semicorxeres (19-21)",
+        "Progressiu 22 i Trino 23"
+      ],
+      "note": "Respecta estrictament la digitació marcada. Busca igualtat absoluta entre la nota greu i l'aguda.",
+      "restSec": 35,
+      "keysSupported": false
+    },
+    {
+      "id": "irons-1-8",
+      "title": "Earl Irons — Flexibilitat Base (Grups 1–8)",
+      "pillar": "flexibilitat",
+      "level": 1,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 21,
+      "endPage": 24,
+      "rotation": 0,
+      "defaultBpm": 76,
+      "minBpm": 60,
+      "maxBpm": 112,
+      "timeSig": "4/4",
+      "durationMin": 9,
+      "fatigue": 2,
+      "variations": [
+        "Grups 1–4 (Relaxació)",
+        "Grups 5–6 (En una respiració)",
+        "Grups 7–8 (Claus del mètode)"
+      ],
+      "note": "La nota greu final de cada grup relaxa llengua i llavis. Si no surt neta, para i descansa.",
+      "restSec": 30,
+      "keysSupported": false
+    },
+    {
+      "id": "irons-9-16",
+      "title": "Earl Irons — Flexibilitat Mitjana (Grups 9–16)",
+      "pillar": "flexibilitat",
+      "level": 2,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 25,
+      "endPage": 29,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 68,
+      "maxBpm": 120,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Lligat amb ritardando final",
+        "Grup 13 a 1 temps per compàs",
+        "Grup 13 picat simple"
+      ],
+      "note": "Puja i baixa la part mitjana de la llengua seguint l'altura. Els grups 15–16 són notes tingudes.",
+      "restSec": 40,
+      "keysSupported": false
+    },
+    {
+      "id": "colin-1-7",
+      "title": "Charles Colin Vol. 1 — Flexibilitats (Ex. 1–7 i Etudes I–II)",
+      "pillar": "flexibilitat",
+      "level": 2,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 36,
+      "endPage": 38,
+      "rotation": 0,
+      "defaultBpm": 72,
+      "minBpm": 58,
+      "maxBpm": 108,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "variations": [
+        "Molt lent (Ex. 1–2)",
+        "En una respiració (Etude I–II)",
+        "Ad lib relaxat (Ex. 6–7)"
+      ],
+      "note": "PAUSA COLIN: Descansa un mínim de 5 segons entre frases per mantenir el llavi elàstic.",
+      "restSec": 35,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-lligat-3",
+      "title": "Arban Lligat — Articulacions i Arpegis (Ex. 31–69)",
+      "pillar": "flexibilitat",
+      "level": 2,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 51,
+      "endPage": 59,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 68,
+      "maxBpm": 120,
+      "timeSig": "6/8",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Lligat original",
+        "Articulacions alternatives (peu de pàgina)",
+        "Ex. 69 en tots els tons"
+      ],
+      "note": "Aplica les variacions d'articulació que proposa Arban a la part inferior de les pàgines 48–51.",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "irons-17-24",
+      "title": "Earl Irons — Avançat i Trino de Llavi (Grups 17–24)",
+      "pillar": "flexibilitat",
+      "level": 3,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 30,
+      "endPage": 35,
+      "rotation": 0,
+      "defaultBpm": 88,
+      "minBpm": 66,
+      "maxBpm": 132,
+      "timeSig": "4/4",
+      "durationMin": 12,
+      "fatigue": 3,
+      "variations": [
+        "Lligat afinant posicions falses (17-19)",
+        "2 octaves i 3a (Grups 21-22)",
+        "Lip Trill (Grup 24)"
+      ],
+      "note": "No forcis el registre extrem; construeix-lo amb aire ràpid. Al Grup 24, practica síl·labes 'a-ee' ràpides.",
+      "restSec": 50,
+      "keysSupported": false
+    },
+    {
+      "id": "colin-8-21",
+      "title": "Charles Colin Vol. 1 — Avançat (Ex. 8–21 i Etudes III–VI)",
+      "pillar": "flexibilitat",
+      "level": 3,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 39,
+      "endPage": 50,
+      "rotation": 0,
+      "defaultBpm": 80,
+      "minBpm": 64,
+      "maxBpm": 118,
+      "timeSig": "4/4",
+      "durationMin": 12,
+      "fatigue": 3,
+      "variations": [
+        "Ex. 8–9 (Etude III)",
+        "Ex. 10–13 (Amb pauses de 5s)",
+        "Ex. 15–21 (Trinos i Etudes V–VI)"
+      ],
+      "note": "OBLIGATORI: Pausa de mínim 5 segons entre compassos (Ex. 10+). Atura't si perds relaxació.",
+      "restSec": 50,
+      "keysSupported": false
+    },
+    {
+      "id": "clarke-1",
+      "title": "Clarke 1r Estudi — Cromàtiques Suaus (Ex. 1–25)",
+      "pillar": "agilitat",
+      "level": 1,
+      "role": "warmup",
+      "bookId": "dossier-tecnica",
+      "page": 51,
+      "endPage": 53,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 68,
+      "maxBpm": 132,
+      "timeSig": "3/4",
+      "durationMin": 7,
+      "fatigue": 1,
+      "variations": [
+        "Lligat pp (8–16 cops en una respiració)",
+        "Picat molt lleuger pp"
+      ],
+      "note": "REGLA CLARKE 1: No superis mai la dinàmica pp. Dits àgils i llavis flexibles sense tensió.",
+      "restSec": 20,
+      "keysSupported": true
+    },
+    {
+      "id": "clarke-2",
+      "title": "Clarke 2n Estudi — Tonalitats Majors (Ex. 27–44)",
+      "pillar": "agilitat",
+      "level": 1,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 54,
+      "endPage": 55,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 72,
+      "maxBpm": 126,
+      "timeSig": "2/4",
+      "durationMin": 9,
+      "fatigue": 2,
+      "variations": [
+        "Lligat (Legato)",
+        "Picat simple lleuger",
+        "Doble picat (tu-ku)",
+        "2 lligades + 2 picades"
+      ],
+      "note": "Dedica més temps a les tonalitats incòmodes (Si, Mi, Reb, Solb). Marca bé els accents.",
+      "restSec": 30,
+      "keysSupported": true
+    },
+    {
+      "id": "arban-escales-maj",
+      "title": "Arban 1 — Escales Majors (Totes les tonalitats)",
+      "pillar": "agilitat",
+      "level": 1,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 62,
+      "endPage": 77,
+      "rotation": 0,
+      "defaultBpm": 80,
+      "minBpm": 64,
+      "maxBpm": 124,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Picat staccato",
+        "Tot lligat",
+        "2 lligades + 2 picades"
+      ],
+      "note": "Prem els pistons fins al fons per aconseguir igualtat de so. No acceleris al final de l'escala.",
+      "restSec": 30,
+      "keysSupported": true
+    },
+    {
+      "id": "clarke-3",
+      "title": "Clarke 3r Estudi — Arpegis i Cromatismes (Ex. 46–64)",
+      "pillar": "agilitat",
+      "level": 2,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 56,
+      "endPage": 59,
+      "rotation": 0,
+      "defaultBpm": 76,
+      "minBpm": 60,
+      "maxBpm": 120,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Sense repeticions (digitació)",
+        "Lligat en una respiració",
+        "Picat simple",
+        "Doble picat"
+      ],
+      "note": "Estudia primer sense repeticions fins a dominar la digitació; després busca una sola respiració.",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "arban-escales-men-crom",
+      "title": "Arban 1 — Escales Menors i Cromàtiques",
+      "pillar": "agilitat",
+      "level": 2,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 78,
+      "endPage": 89,
+      "rotation": 0,
+      "defaultBpm": 80,
+      "minBpm": 64,
+      "maxBpm": 120,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Menors melòdiques i harmòniques (p. 78)",
+        "Cromàtiques (p. 79–82)",
+        "Tresets cromàtics (p. 83–89)"
+      ],
+      "note": "Clau per polir el doaté. Mantén el pols ferm amb metrònom especialment als canvis de registre.",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "clarke-4",
+      "title": "Clarke 4t Estudi — Trinos de To Sencer (Ex. 66–85)",
+      "pillar": "agilitat",
+      "level": 2,
+      "role": "main",
+      "bookId": "dossier-tecnica",
+      "page": 60,
+      "endPage": 66,
+      "rotation": 0,
+      "defaultBpm": 96,
+      "minBpm": 80,
+      "maxBpm": 144,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Lligat pp",
+        "Picat simple",
+        "Doble picat"
+      ],
+      "note": "Atenció especial als intervals Si-Do# (Ex. 71) i Do-Re (Ex. 72): dits solts, zero força innecessària.",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "arban2-escales-3a",
+      "title": "Escales Arban 2 — 3a Sèrie Majors i Concatenacions",
+      "pillar": "agilitat",
+      "level": 3,
+      "role": "main",
+      "bookId": "escales-arban-2",
+      "page": 1,
+      "endPage": 7,
+      "rotation": 0,
+      "defaultBpm": 80,
+      "minBpm": 64,
+      "maxBpm": 120,
+      "timeSig": "3/4",
+      "durationMin": 11,
+      "fatigue": 3,
+      "variations": [
+        "Articulació original",
+        "Variacions 'A' de peu de pàgina",
+        "Concatenacions lligades (p. 6–7)"
+      ],
+      "note": "Inclou cincuets, sisets i setets. Transporta els exercicis marcats amb 'T' a altres tonalitats.",
+      "restSec": 40,
+      "keysSupported": true
+    },
+    {
+      "id": "arban2-escales-men",
+      "title": "Escales Arban 2 — 2a Sèrie Menors (Melòdica i Harmònica)",
+      "pillar": "agilitat",
+      "level": 3,
+      "role": "main",
+      "bookId": "escales-arban-2",
+      "page": 8,
+      "endPage": 18,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 68,
+      "maxBpm": 124,
+      "timeSig": "4/4",
+      "durationMin": 11,
+      "fatigue": 2,
+      "variations": [
+        "Tipus Melòdic (M)",
+        "Tipus Harmònic (H)",
+        "Recapitulació (p. 18)"
+      ],
+      "note": "Controla les alteracions dobles (#/x) en les tonalitats amb molts sostinguts.",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "arban2-pentafons",
+      "title": "Escales Arban 2 — Modes Pentàfons (Pont a Improvisació)",
+      "pillar": "agilitat",
+      "level": 3,
+      "role": "main",
+      "bookId": "escales-arban-2",
+      "page": 19,
+      "endPage": 26,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 66,
+      "maxBpm": 124,
+      "timeSig": "6/8",
+      "durationMin": 11,
+      "fatigue": 2,
+      "variations": [
+        "Original",
+        "Articulacions 'A'",
+        "Transport 'T' per semitons"
+      ],
+      "note": "Escales pentatòniques en els 5 modes. Base directa per al futur laboratori d'improvisació moderna!",
+      "restSec": 35,
+      "keysSupported": true
+    },
+    {
+      "id": "arban-primers",
+      "title": "Arban 1 — Primers Estudis d'Emissió i Picat (Ex. 11–50)",
+      "pillar": "picat",
+      "level": 1,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 16,
+      "endPage": 25,
+      "rotation": 0,
+      "defaultBpm": 88,
+      "minBpm": 72,
+      "maxBpm": 132,
+      "timeSig": "4/4",
+      "durationMin": 9,
+      "fatigue": 1,
+      "variations": [
+        "Picat franc (ta)",
+        "Staccato curt i lleuger",
+        "Lligat-picat (da-da)"
+      ],
+      "note": "Atac net i instantani sense 'dua'. Igualtat rítmica absoluta en totes les corxeres.",
+      "restSec": 25,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-sincopes",
+      "title": "Arban 1 — Síncopes (Ex. 1–12)",
+      "pillar": "picat",
+      "level": 1,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 26,
+      "endPage": 28,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 68,
+      "maxBpm": 120,
+      "timeSig": "4/4",
+      "durationMin": 8,
+      "fatigue": 2,
+      "variations": [
+        "Sostingut sense inflar la 2a meitat",
+        "Allegro (Ex. 9–12)"
+      ],
+      "note": "No accentuïs mai la segona meitat de la síncopa. Prerequisit clau per a l'Estudi Característic 1.",
+      "restSec": 30,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-puntillos",
+      "title": "Arban 1 — Corxeres amb Puntillo i Semicorxeres (Ex. 13–27)",
+      "pillar": "picat",
+      "level": 1,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 29,
+      "endPage": 34,
+      "rotation": 0,
+      "pageRotations": {
+        "34": 180
+      },
+      "defaultBpm": 84,
+      "minBpm": 68,
+      "maxBpm": 116,
+      "timeSig": "2/4",
+      "durationMin": 9,
+      "fatigue": 2,
+      "variations": [
+        "Marxa precisa (Ex. 13–18)",
+        "Lleugeresa corxera+semicorxeres (Ex. 19–27)"
+      ],
+      "note": "Dona al puntillo el seu valor exacte sense convertir-lo en silenci. (La p. 34 s'auto-gira 180°).",
+      "restSec": 30,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-68",
+      "title": "Arban 1 — Estudis en 6/8 (Ex. 28–38)",
+      "pillar": "picat",
+      "level": 2,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 35,
+      "endPage": 39,
+      "rotation": 0,
+      "defaultBpm": 76,
+      "minBpm": 60,
+      "maxBpm": 112,
+      "timeSig": "6/8",
+      "durationMin": 9,
+      "fatigue": 2,
+      "variations": [
+        "A 6 corxeres (control)",
+        "A 2 negres amb punt (fluïdesa)"
+      ],
+      "note": "Evita allargar la 3a o 6a corxera del compàs. Igualtat i lleugeresa.",
+      "restSec": 30,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-intervals",
+      "title": "Arban 2 — Intervals, Octaves, Tresets i Arpegis",
+      "pillar": "picat",
+      "level": 2,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 128,
+      "endPage": 155,
+      "rotation": 0,
+      "defaultBpm": 80,
+      "minBpm": 64,
+      "maxBpm": 120,
+      "timeSig": "4/4",
+      "durationMin": 11,
+      "fatigue": 2,
+      "variations": [
+        "Intervals (p. 128–134)",
+        "Tresets i Semicorxeres (p. 135–144)",
+        "Arpegis Maj/men/7a (p. 145–155)"
+      ],
+      "note": "Treballa el salt d'interval pensant l'afinació abans d'atacar. Prerequisit per als Característics 6–10.",
+      "restSec": 40,
+      "keysSupported": true
+    },
+    {
+      "id": "arban-ornaments",
+      "title": "Arban 2 — Notes d'Adorn (Grupettos, Apoyatures i Trinos)",
+      "pillar": "picat",
+      "level": 2,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 94,
+      "endPage": 125,
+      "rotation": 0,
+      "defaultBpm": 76,
+      "minBpm": 60,
+      "maxBpm": 116,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "variations": [
+        "Preparatoris Grupetto (p. 94–101)",
+        "Grupettos i Apoyatures (p. 102–113)",
+        "Trinos i Mordents (p. 114–125)"
+      ],
+      "note": "Comença lent perquè dits i aire vagin exactament junts. Prerequisit per als Característics 2, 3 i 11.",
+      "restSec": 35,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-triple",
+      "title": "Arban 2 — Triple Picat (tu-tu-ku / ta-ta-ka)",
+      "pillar": "picat",
+      "level": 3,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 158,
+      "endPage": 177,
+      "rotation": 0,
+      "defaultBpm": 88,
+      "minBpm": 72,
+      "maxBpm": 144,
+      "timeSig": "4/4",
+      "durationMin": 11,
+      "fatigue": 3,
+      "variations": [
+        "Tu-tu-ku igualat",
+        "Tu-ku-tu alternat",
+        "Mode progressiu (+2 BPM cada 4 comp.)"
+      ],
+      "note": "La síl·laba 'ku' ha de tenir el mateix pes i so que la 'tu'. Practica també començant amb 'ku' lent.",
+      "restSec": 45,
+      "keysSupported": false
+    },
+    {
+      "id": "arban-doble",
+      "title": "Arban 2 — Doble Picat i Lligat-Doble Picat (tu-ku)",
+      "pillar": "picat",
+      "level": 3,
+      "role": "main",
+      "bookId": "arban-orti",
+      "page": 178,
+      "endPage": 195,
+      "rotation": 0,
+      "defaultBpm": 92,
+      "minBpm": 76,
+      "maxBpm": 152,
+      "timeSig": "2/4",
+      "durationMin": 11,
+      "fatigue": 3,
+      "variations": [
+        "Doble picat pur (p. 178–185)",
+        "Lligat i Doble picat (p. 186–190)",
+        "Estudis especials (p. 191–195)"
+      ],
+      "note": "Flux d'aire continu per sota la llengua; la llengua només talla l'aire sense frenar-lo.",
+      "restSec": 45,
+      "keysSupported": false
+    },
+    {
+      "id": "boss-clarke-e1",
+      "title": "Clarke — Etude I (Ex. 26)",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "clarke",
+      "bookId": "dossier-tecnica",
+      "page": 53,
+      "endPage": 53,
+      "rotation": 0,
+      "defaultBpm": 96,
+      "minBpm": 76,
+      "maxBpm": 124,
+      "timeSig": "6/8",
+      "durationMin": 6,
+      "fatigue": 2,
+      "prereqs": [
+        "clarke-1"
+      ],
+      "variations": [
+        "Lligat pp",
+        "En una respiració"
+      ],
+      "note": "Prova final del Clarke 1. Mantén el pp i la suavitat cromàtica.",
+      "restSec": 35,
+      "fragments": [
+        "1a meitat",
+        "2a meitat",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "boss-clarke-e2",
+      "title": "Clarke — Etude II (Ex. 45)",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "clarke",
+      "bookId": "dossier-tecnica",
+      "page": 55,
+      "endPage": 55,
+      "rotation": 0,
+      "defaultBpm": 108,
+      "minBpm": 80,
+      "maxBpm": 144,
+      "timeSig": "4/4",
+      "durationMin": 7,
+      "fatigue": 2,
+      "prereqs": [
+        "clarke-2"
+      ],
+      "variations": [
+        "Lligat",
+        "Picat simple",
+        "Doble picat"
+      ],
+      "note": "Objectiu original: negra = 144, sempre en piano i amb accents nets.",
+      "restSec": 35,
+      "fragments": [
+        "1a meitat",
+        "2a meitat",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "boss-clarke-e3",
+      "title": "Clarke — Etude III (Ex. 65)",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "clarke",
+      "bookId": "dossier-tecnica",
+      "page": 59,
+      "endPage": 59,
+      "rotation": 0,
+      "defaultBpm": 100,
+      "minBpm": 76,
+      "maxBpm": 138,
+      "timeSig": "4/4",
+      "durationMin": 8,
+      "fatigue": 3,
+      "prereqs": [
+        "clarke-3"
+      ],
+      "variations": [
+        "Lligat",
+        "Picat",
+        "En una respiració"
+      ],
+      "note": "Objectiu original: negra = 138. Control absolut de respiració i dits.",
+      "restSec": 45,
+      "fragments": [
+        "Línies 1–4",
+        "Línies 5–8",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "estil-1-4",
+      "title": "Arban III — Estudis d'Estil 1–4 (Cantabile i Fraseig)",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "estil",
+      "bookId": "arban-3",
+      "page": 1,
+      "endPage": 2,
+      "rotation": 0,
+      "defaultBpm": 72,
+      "minBpm": 56,
+      "maxBpm": 104,
+      "timeSig": "4/4",
+      "durationMin": 9,
+      "fatigue": 2,
+      "prereqs": [
+        "cich-ad",
+        "arban-lligat-1"
+      ],
+      "variations": [
+        "Estudi 1–2 (Andante espressivo)",
+        "Estudi 3–4 (Andantino / Allegro moderato)"
+      ],
+      "note": "Prioritza bellesa de so, vibrato natural sobre l'aire i musicalitat.",
+      "restSec": 35,
+      "fragments": [
+        "Estudi 1",
+        "Estudi 2",
+        "Estudi 3",
+        "Estudi 4"
+      ]
+    },
+    {
+      "id": "estil-5-8",
+      "title": "Arban III — Estudis d'Estil 5–8 (Contrast i Brillantor)",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "estil",
+      "bookId": "arban-3",
+      "page": 3,
+      "endPage": 6,
+      "rotation": 0,
+      "defaultBpm": 88,
+      "minBpm": 64,
+      "maxBpm": 124,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 2,
+      "prereqs": [
+        "arban-primers",
+        "arban-lligat-2"
+      ],
+      "variations": [
+        "Estudi 5–6 (Allegretto / Presto)",
+        "Estudi 7–8 (Brillante / Moderato risoluto)"
+      ],
+      "note": "Cuida els canvis bruscos de caràcter (dolce vs brillant).",
+      "restSec": 40,
+      "fragments": [
+        "Estudi 5",
+        "Estudi 6",
+        "Estudi 7",
+        "Estudi 8"
+      ]
+    },
+    {
+      "id": "estil-9-12",
+      "title": "Arban III — Estudis d'Estil 9–12 (Elegància i Trinos)",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "estil",
+      "bookId": "arban-3",
+      "page": 7,
+      "endPage": 10,
+      "rotation": 0,
+      "pageRotations": {
+        "8": 90
+      },
+      "defaultBpm": 84,
+      "minBpm": 64,
+      "maxBpm": 120,
+      "timeSig": "2/4",
+      "durationMin": 11,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-ornaments",
+        "arban-68"
+      ],
+      "variations": [
+        "Estudi 9–10 (Elegància / Allegretto)",
+        "Estudi 11–12 (Largamente / Trinos)"
+      ],
+      "note": "La pàgina 8 (Estudi 10) s'auto-gira 90° automàticament. Gran control de trinos a l'Estudi 12.",
+      "restSec": 45,
+      "fragments": [
+        "Estudi 9",
+        "Estudi 10",
+        "Estudi 11",
+        "Estudi 12"
+      ]
+    },
+    {
+      "id": "char-1",
+      "title": "Característic nº 1 — Precisió rítmica i síncopes",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 1,
+      "bookId": "arban-orti",
+      "page": 196,
+      "endPage": 197,
+      "rotation": 0,
+      "defaultBpm": 92,
+      "minBpm": 64,
+      "maxBpm": 128,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-sincopes",
+        "arban-primers"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Atacs nets i síncopes estrictes sense inflar la 2a meitat. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-2",
+      "title": "Característic nº 2 — Grupettos i semicorxeres",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 2,
+      "bookId": "arban-orti",
+      "page": 198,
+      "endPage": 199,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 60,
+      "maxBpm": 120,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-ornaments",
+        "arban-escales-maj"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Igualtat en grupettos i fluïdesa de dits. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-3",
+      "title": "Característic nº 3 — Articulació i tresets ràpids",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 3,
+      "bookId": "arban-orti",
+      "page": 200,
+      "endPage": 201,
+      "rotation": 0,
+      "defaultBpm": 88,
+      "minBpm": 60,
+      "maxBpm": 124,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-puntillos",
+        "arban-ornaments"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Combina lleugeresa de llengua i dits àgils. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-4",
+      "title": "Característic nº 4 — Agilitat, salts i arpegis",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 4,
+      "bookId": "arban-orti",
+      "page": 202,
+      "endPage": 203,
+      "rotation": 0,
+      "defaultBpm": 96,
+      "minBpm": 68,
+      "maxBpm": 132,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-intervals",
+        "clarke-2"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Salts amplis amb columna d'aire constant. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-5",
+      "title": "Característic nº 5 — Cromatismes i flexibilitat",
+      "pillar": "estudis",
+      "level": 2,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 5,
+      "bookId": "arban-orti",
+      "page": 204,
+      "endPage": 205,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 60,
+      "maxBpm": 120,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-escales-men-crom",
+        "arban-lligat-2"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Domini cromàtic i passatges lligats nets. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-6",
+      "title": "Característic nº 6 — Intervals amplis i arpegis",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 6,
+      "bookId": "arban-orti",
+      "page": 206,
+      "endPage": 207,
+      "rotation": 0,
+      "defaultBpm": 88,
+      "minBpm": 60,
+      "maxBpm": 124,
+      "timeSig": "3/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-intervals",
+        "irons-9-16"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Centra cada salt d'interval sense moure la boquilla. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-7",
+      "title": "Característic nº 7 — Lleugeresa i picat en 6/8",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 7,
+      "bookId": "arban-orti",
+      "page": 208,
+      "endPage": 209,
+      "rotation": 0,
+      "defaultBpm": 80,
+      "minBpm": 60,
+      "maxBpm": 116,
+      "timeSig": "6/8",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-68",
+        "clarke-3"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Estil lleuger i precís en compàs compost. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-8",
+      "title": "Característic nº 8 — Velocitat i flexibilitat lligada",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 8,
+      "bookId": "arban-orti",
+      "page": 210,
+      "endPage": 211,
+      "rotation": 0,
+      "defaultBpm": 92,
+      "minBpm": 64,
+      "maxBpm": 128,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "colin-1-7",
+        "arban-lligat-3"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Fluïdesa entre registres sense tensió. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-9",
+      "title": "Característic nº 9 — Virtuosisme d'escales i arpegis",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 9,
+      "bookId": "arban-orti",
+      "page": 212,
+      "endPage": 213,
+      "rotation": 0,
+      "defaultBpm": 96,
+      "minBpm": 68,
+      "maxBpm": 132,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-escales-maj",
+        "arban-intervals"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Igualtat de so en arpegis ràpids. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-10",
+      "title": "Característic nº 10 — Picat ràpid i resistència",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 10,
+      "bookId": "arban-orti",
+      "page": 214,
+      "endPage": 215,
+      "rotation": 0,
+      "defaultBpm": 100,
+      "minBpm": 72,
+      "maxBpm": 136,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-doble",
+        "clarke-4"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Resistència d'articulació en passatges llargs. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-11",
+      "title": "Característic nº 11 — Ornaments, trinos i estil",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 11,
+      "bookId": "arban-orti",
+      "page": 216,
+      "endPage": 217,
+      "rotation": 0,
+      "defaultBpm": 84,
+      "minBpm": 60,
+      "maxBpm": 120,
+      "timeSig": "3/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-ornaments",
+        "irons-17-24"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Elegància en trinos i mordents. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-12",
+      "title": "Característic nº 12 — Doble i triple picat aplicat",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 12,
+      "bookId": "arban-orti",
+      "page": 218,
+      "endPage": 219,
+      "rotation": 0,
+      "defaultBpm": 96,
+      "minBpm": 68,
+      "maxBpm": 132,
+      "timeSig": "2/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-triple",
+        "arban-doble"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Transferència musical del picat múltiple. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-13",
+      "title": "Característic nº 13 — Bravura i grans salts",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 13,
+      "bookId": "arban-orti",
+      "page": 220,
+      "endPage": 221,
+      "rotation": 0,
+      "defaultBpm": 92,
+      "minBpm": 64,
+      "maxBpm": 128,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-intervals",
+        "colin-8-21"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "Control del registre agut i projecció. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    },
+    {
+      "id": "char-14",
+      "title": "Característic nº 14 — Gran Estudi Final de Virtuosisme",
+      "pillar": "estudis",
+      "level": 3,
+      "role": "boss",
+      "bossGroup": "caracteristics",
+      "charNumber": 14,
+      "bookId": "arban-orti",
+      "page": 222,
+      "endPage": 224,
+      "rotation": 0,
+      "defaultBpm": 96,
+      "minBpm": 68,
+      "maxBpm": 132,
+      "timeSig": "4/4",
+      "durationMin": 10,
+      "fatigue": 3,
+      "prereqs": [
+        "arban-triple",
+        "arban-doble",
+        "arban2-escales-3a"
+      ],
+      "variations": [
+        "Lent (precisió i so)",
+        "Tempo mitjà (fraseig)",
+        "A tempo (concert)"
+      ],
+      "note": "El repte definitiu de l'Arban. Treballa'l per seccions. (Si la pàgina inicial varia +/-1 al teu PDF, ajusta-la al botó de calibratge del faristol).",
+      "restSec": 45,
+      "fragments": [
+        "Secció A (c. 1–16)",
+        "Secció B (c. 17–32)",
+        "Final",
+        "Sencer"
+      ]
+    }
+  ],
+  "fiveWeeks": {
+    "warmupChecklist": [
+      "1. Peus ferms a terra i relaxació corporal.",
+      "2. Moviments circulars del cap (esquerra i dreta) amb inspiració/espiració.",
+      "3. Rotació d'espatlles alternant dreta/esquerra i endavant/endarrere.",
+      "4. Rotació simultània de les dues espatlles.",
+      "5. Moviment circular de malucs cap a esquerra i dreta.",
+      "6. Amb braços aixecats, balanceig de malucs.",
+      "7. Moviments circulars d'ambdues cames.",
+      "8. Moviments circulars d'ambdós peus.",
+      "9. Sacsejar mans esquerra i dreta.",
+      "10. Sacsejar braços esquerra i dret.",
+      "11. Tocar amb els dits sobre un piano imaginari.",
+      "12. Respiració ràpida (gos gran -> mitjà -> petit).",
+      "13. Respiracions baixes controlades en temps.",
+      "14. Bufa a través de l'instrument sense boquilla.",
+      "15. Bufa intensament amb boquilla i instrument fins a sentir el xiulet."
+    ],
+    "weeks": [
+      {
+        "week": 1,
+        "title": "Setmana 1 — Bases, Bending i Pedals Inicials",
+        "focus": "Col·locació, aire, Caruso, Schlossberg base (1a, 4a, 7-11a), Stamp p.25 i Harold 1-3.",
+        "steps": [
+          {
+            "id": "w1-1",
+            "title": "Calentamiento Corporal (15 passos)",
+            "bookId": "cinco-semanas",
+            "page": 65,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 5,
+            "minShort": 3,
+            "reentry": true,
+            "isWarmup": true,
+            "note": "Fes el checklist interactiu abans d'agafar la trompeta."
+          },
+          {
+            "id": "w1-2",
+            "title": "Caruso — 6 Notes Màgiques",
+            "bookId": "cinco-semanas",
+            "page": 64,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 5,
+            "reentry": true,
+            "note": "B = Soplo (aire sol), T = Picat. Marca el pols amb el peu; tracta-ho com a cal·listènia física."
+          },
+          {
+            "id": "w1-3",
+            "title": "Schlossberg — Ex. 1a i 4a amb bending",
+            "bookId": "dossier-tecnica",
+            "page": 1,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 7,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Notes llargues amb bending controlat sense perdre el centre del so."
+          },
+          {
+            "id": "w1-4",
+            "title": "James Stamp — Boquilles cap amunt + 1a Alternativa + Escales",
+            "bookId": "cinco-semanas",
+            "page": 63,
+            "endPage": 61,
+            "reversePages": true,
+            "rotation": 0,
+            "bpm": 66,
+            "minFull": 10,
+            "minShort": 6,
+            "reentry": true,
+            "note": "Boquilla cap amunt i doble pedal (p. 63), 1a alternativa (p. 62) i escales amb 4–6 alteracions (p. 61)."
+          },
+          {
+            "id": "w1-5",
+            "title": "Schlossberg — Ex. 7, 8, 11 i 11a amb rebots",
+            "bookId": "cinco-semanas",
+            "page": 60,
+            "endPage": 59,
+            "reversePages": true,
+            "rotation": 180,
+            "pageRotations": {
+              "60": 180,
+              "59": 0
+            },
+            "bpm": 66,
+            "minFull": 10,
+            "minShort": 5,
+            "reentry": true,
+            "note": "Auto-girat 180° a la pàgina 60. Fes els rebots suaus sense apretar."
+          },
+          {
+            "id": "w1-6",
+            "title": "James Stamp — Pàg. 25 (Lligat, Doble, Triple i Senzill)",
+            "bookId": "cinco-semanas",
+            "page": 58,
+            "rotation": 0,
+            "bpm": 84,
+            "minFull": 8,
+            "minShort": 4,
+            "reentry": true,
+            "note": "A: marcato per compressió d'aire; B: lligat per fluir. Puja cromàticament sense forçar."
+          },
+          {
+            "id": "w1-7",
+            "title": "Harold — Pedals atacades (Pàgs. 1, 2 i 3)",
+            "bookId": "cinco-semanas",
+            "page": 57,
+            "endPage": 55,
+            "reversePages": true,
+            "rotation": 0,
+            "pageRotations": {
+              "55": 180
+            },
+            "bpm": 60,
+            "minFull": 8,
+            "minShort": 0,
+            "reentry": false,
+            "note": "Opcional en mode Re-entrada 30 min. Auto-gir a p. 55."
+          },
+          {
+            "id": "w1-8",
+            "title": "Posar la Emisión (Negra = 60)",
+            "bookId": "cinco-semanas",
+            "page": 54,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Pols estricte a 60. Pensa la nota abans d'emetre, 'encistella' en un punt visual. Màxim 5 intents per nota, sense trencar mai el pols."
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "title": "Setmana 2 — Flexibilitat Progressiva i Stamp 2a Alternativa",
+        "focus": "Schlossberg 1a + 14, 15, 16, 18 amb rebots, Stamp p. 16 i 25, Harold 8–9.",
+        "steps": [
+          {
+            "id": "w2-1",
+            "title": "Calentamiento Corporal (15 passos)",
+            "bookId": "cinco-semanas",
+            "page": 52,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 5,
+            "minShort": 3,
+            "reentry": true,
+            "isWarmup": true,
+            "note": "Relaxació corporal i respiració baixa."
+          },
+          {
+            "id": "w2-2",
+            "title": "Caruso — 6 Notes Màgiques",
+            "bookId": "cinco-semanas",
+            "page": 51,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 5,
+            "reentry": true,
+            "note": "Mantén la disciplina física: B = Soplo, T = Picat."
+          },
+          {
+            "id": "w2-3",
+            "title": "Schlossberg — Ex. 1a amb bending (Do a Fa# greu)",
+            "bookId": "dossier-tecnica",
+            "page": 1,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Baixa progressivament fins al Fa# greu mantenint l'aire estable."
+          },
+          {
+            "id": "w2-4",
+            "title": "James Stamp — 2a Alternativa (3a) + Pàg. 16 (3c)",
+            "bookId": "cinco-semanas",
+            "page": 50,
+            "endPage": 48,
+            "reversePages": true,
+            "rotation": 0,
+            "bpm": 66,
+            "minFull": 11,
+            "minShort": 6,
+            "reentry": true,
+            "note": "Boquilles cap amunt i doble pedal, p. 50–49 (3a) i p. 48 (3c)."
+          },
+          {
+            "id": "w2-5",
+            "title": "Schlossberg — Ex. 14, 15, 16 i 18 amb rebots",
+            "bookId": "cinco-semanas",
+            "page": 47,
+            "endPage": 46,
+            "reversePages": true,
+            "rotation": 0,
+            "bpm": 68,
+            "minFull": 11,
+            "minShort": 6,
+            "reentry": true,
+            "note": "L'Ex. 18 inclou variacions A, B, C, D i E (staccato)."
+          },
+          {
+            "id": "w2-6",
+            "title": "James Stamp — Pàg. 25 (Scale Velocity)",
+            "bookId": "cinco-semanas",
+            "page": 45,
+            "rotation": 0,
+            "bpm": 88,
+            "minFull": 8,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Igualtat d'aire en passatges cromàtics."
+          },
+          {
+            "id": "w2-7",
+            "title": "Harold — Pedals atacades (Pàgs. 8 i 9)",
+            "bookId": "cinco-semanas",
+            "page": 44,
+            "endPage": 43,
+            "reversePages": true,
+            "rotation": 0,
+            "pageRotations": {
+              "43": 180
+            },
+            "bpm": 60,
+            "minFull": 7,
+            "minShort": 0,
+            "reentry": false,
+            "note": "Auto-gir 180° a la pàgina 43."
+          },
+          {
+            "id": "w2-8",
+            "title": "Posar la Emisión (Negra = 60)",
+            "bookId": "cinco-semanas",
+            "page": 42,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Una sola emissió per compàs a negra = 60, obrint intervals per semitons."
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "title": "Setmana 3 — Rebots Mitjans, Flash i Harold Legato/Atacat",
+        "focus": "Schlossberg 2a + 21–29, Stamp 3a Alternativa + p. 20 (flash), Harold 12–13.",
+        "steps": [
+          {
+            "id": "w3-1",
+            "title": "Calentamiento Corporal (15 passos)",
+            "bookId": "cinco-semanas",
+            "page": 40,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 5,
+            "minShort": 3,
+            "reentry": true,
+            "isWarmup": true,
+            "note": "Activa el cos i la respiració abans d'atacar la sessió 3."
+          },
+          {
+            "id": "w3-2",
+            "title": "Caruso — 6 Notes Màgiques",
+            "bookId": "cinco-semanas",
+            "page": 39,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 5,
+            "reentry": true,
+            "note": "Focus absolut en equilibri d'embocadura."
+          },
+          {
+            "id": "w3-3",
+            "title": "Schlossberg — Ex. 2a amb bending (Sol a Mi) i cromàtic",
+            "bookId": "dossier-tecnica",
+            "page": 1,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Treballa el regulador p < mf > p amb el centre d'afinació immòbil."
+          },
+          {
+            "id": "w3-4",
+            "title": "James Stamp — 3a Alternativa amb subidas, rebote i doble pedal",
+            "bookId": "cinco-semanas",
+            "page": 38,
+            "endPage": 36,
+            "reversePages": true,
+            "rotation": 180,
+            "pageRotations": {
+              "38": 180,
+              "37": 180,
+              "36": 0
+            },
+            "bpm": 68,
+            "minFull": 10,
+            "minShort": 6,
+            "reentry": true,
+            "note": "Pàgines 38 i 37 auto-girades 180°."
+          },
+          {
+            "id": "w3-5",
+            "title": "Schlossberg — Ex. 21 a 29 amb rebots",
+            "bookId": "cinco-semanas",
+            "page": 35,
+            "endPage": 34,
+            "reversePages": true,
+            "rotation": 0,
+            "bpm": 70,
+            "minFull": 11,
+            "minShort": 6,
+            "reentry": true,
+            "note": "L'Ex. 25 també es pot tocar staccato."
+          },
+          {
+            "id": "w3-6",
+            "title": "James Stamp — Pàg. 20 (Posició fixa, rebots i flash)",
+            "bookId": "cinco-semanas",
+            "page": 33,
+            "rotation": 0,
+            "bpm": 76,
+            "minFull": 8,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Repeteix cada exercici 3 vegades alternant llavis i pistons al trino."
+          },
+          {
+            "id": "w3-7",
+            "title": "Harold — Pàg. 12 legato i Pàg. 13 atacades",
+            "bookId": "cinco-semanas",
+            "page": 32,
+            "endPage": 31,
+            "reversePages": true,
+            "rotation": 180,
+            "bpm": 62,
+            "minFull": 8,
+            "minShort": 0,
+            "reentry": false,
+            "note": "Les dues pàgines s'auto-giren 180°."
+          },
+          {
+            "id": "w3-8",
+            "title": "Posar la Emisión (Negra = 60)",
+            "bookId": "cinco-semanas",
+            "page": 30,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Tanca la sessió centrant l'atac a negra = 60."
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "title": "Setmana 4 — Trinos, Bending Avançat i Arpegis Amplis",
+        "focus": "Schlossberg 3a + 31–34, Stamp 4a Alternativa + p. 20–21 (Trino i Bending), Harold 14–15.",
+        "steps": [
+          {
+            "id": "w4-1",
+            "title": "Calentamiento Corporal (15 passos)",
+            "bookId": "cinco-semanas",
+            "page": 28,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 5,
+            "minShort": 3,
+            "reentry": true,
+            "isWarmup": true,
+            "note": "Checklist corporal complet."
+          },
+          {
+            "id": "w4-2",
+            "title": "Caruso — 6 Notes Màgiques",
+            "bookId": "cinco-semanas",
+            "page": 27,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 5,
+            "reentry": true,
+            "note": "B = Soplo, T = Picat. Sense tensió a les espatlles."
+          },
+          {
+            "id": "w4-3",
+            "title": "Schlossberg — Ex. 3a (Do central a La en bending i cromàtic)",
+            "bookId": "dossier-tecnica",
+            "page": 1,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Control de dinàmica p a mf i afinació."
+          },
+          {
+            "id": "w4-4",
+            "title": "James Stamp — 4a Alternativa (subidas, rebots i doble pedal)",
+            "bookId": "cinco-semanas",
+            "page": 26,
+            "endPage": 25,
+            "reversePages": true,
+            "rotation": 180,
+            "bpm": 70,
+            "minFull": 10,
+            "minShort": 5,
+            "reentry": true,
+            "note": "Auto-girat 180°."
+          },
+          {
+            "id": "w4-5",
+            "title": "Schlossberg — Ex. 31 al 34 amb rebots",
+            "bookId": "cinco-semanas",
+            "page": 24,
+            "rotation": 0,
+            "bpm": 72,
+            "minFull": 10,
+            "minShort": 5,
+            "reentry": true,
+            "note": "També tens els 31–32 complets al Dossier Masterclass p. 8."
+          },
+          {
+            "id": "w4-6",
+            "title": "James Stamp — Trino (p. 20) i Bending (p. 21)",
+            "bookId": "cinco-semanas",
+            "page": 23,
+            "endPage": 22,
+            "reversePages": true,
+            "rotation": 0,
+            "bpm": 76,
+            "minFull": 10,
+            "minShort": 5,
+            "reentry": true,
+            "note": "Doblega la nota 1/2 to avall només amb els llavis mantenint el suport diafragmàtic."
+          },
+          {
+            "id": "w4-7",
+            "title": "Harold — Pàgs. 14 i 15 atacades",
+            "bookId": "cinco-semanas",
+            "page": 21,
+            "endPage": 20,
+            "reversePages": true,
+            "rotation": 0,
+            "pageRotations": {
+              "20": 180
+            },
+            "bpm": 64,
+            "minFull": 7,
+            "minShort": 0,
+            "reentry": false,
+            "note": "Auto-gir 180° a la pàgina 20."
+          },
+          {
+            "id": "w4-8",
+            "title": "Posar la Emisión (Negra = 60)",
+            "bookId": "cinco-semanas",
+            "page": 19,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Negra = 60 immòbil fins al final."
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "title": "Setmana 5 — Síntesi Total: Intervals, Octaves i Doble Rebot",
+        "focus": "Schlossberg 1a–1c + 36b, 37, 41, 44, 47–50, Stamp 5a Alternativa + p. 22, Harold 18–20.",
+        "steps": [
+          {
+            "id": "w5-1",
+            "title": "Calentamiento Corporal (15 passos)",
+            "bookId": "cinco-semanas",
+            "page": 17,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 5,
+            "minShort": 3,
+            "reentry": true,
+            "isWarmup": true,
+            "note": "Prepara cos i respiració per a la setmana més completa."
+          },
+          {
+            "id": "w5-2",
+            "title": "Caruso — 6 Notes Màgiques",
+            "bookId": "cinco-semanas",
+            "page": 16,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 5,
+            "reentry": true,
+            "note": "Cal·listènia d'embocadura a 60 BPM."
+          },
+          {
+            "id": "w5-3",
+            "title": "Schlossberg — Ex. 1a, 1b i 1c amb bending",
+            "bookId": "cinco-semanas",
+            "page": 2,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Totes les posicions amb bending a la 2a volta."
+          },
+          {
+            "id": "w5-4",
+            "title": "James Stamp — 5a Alternativa + Pàg. 22 en tonalitats",
+            "bookId": "cinco-semanas",
+            "page": 3,
+            "endPage": 6,
+            "rotation": 0,
+            "pageRotations": {
+              "4": 180
+            },
+            "bpm": 72,
+            "minFull": 11,
+            "minShort": 6,
+            "reentry": true,
+            "note": "Alternative warm-ups menor (p. 3), subidas/rebots (p. 4–5) i pàg. 22 amb bending (p. 6)."
+          },
+          {
+            "id": "w5-5",
+            "title": "Schlossberg — 36b, 37, 41, 44, 47 (doble rebot) i 48–50 (Octaves)",
+            "bookId": "cinco-semanas",
+            "page": 7,
+            "endPage": 11,
+            "rotation": 0,
+            "bpm": 76,
+            "minFull": 14,
+            "minShort": 7,
+            "reentry": true,
+            "note": "Inclou variacions de 36B, intervals (37–43), doble rebot (44, 47) i octaves (49–50)."
+          },
+          {
+            "id": "w5-6",
+            "title": "Harold — Pàgs. 18, 19 i 20 atacades fins a doble pedal",
+            "bookId": "cinco-semanas",
+            "page": 13,
+            "endPage": 15,
+            "rotation": 0,
+            "pageRotations": {
+              "13": 180
+            },
+            "bpm": 64,
+            "minFull": 8,
+            "minShort": 0,
+            "reentry": false,
+            "note": "Auto-gir 180° a la pàgina 13."
+          },
+          {
+            "id": "w5-7",
+            "title": "Posar la Emisión (Negra = 60)",
+            "bookId": "cinco-semanas",
+            "page": 1,
+            "rotation": 0,
+            "bpm": 60,
+            "minFull": 6,
+            "minShort": 4,
+            "reentry": true,
+            "note": "Tancament precís i tranquil a negra = 60."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0d1117" />
+  <title>Trumpet Lab — Entrenador de Tècnica</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar / Bottom Navigation -->
+    <nav class="main-nav" aria-label="Navegació principal">
+      <div class="brand">
+        <img src="./assets/icon.svg" alt="Trumpet Lab" class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-name">Trumpet Lab</span>
+          <span class="brand-sub">v1.0 · Estudi &amp; Faristol</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <button class="nav-btn active" data-view="today">
+          <span class="nav-ico">🎯</span>
+          <span class="nav-lbl">Avui</span>
+        </button>
+        <button class="nav-btn" data-view="stand">
+          <span class="nav-ico">🎼</span>
+          <span class="nav-lbl">Faristol</span>
+        </button>
+        <button class="nav-btn" data-view="tree">
+          <span class="nav-ico">🌳</span>
+          <span class="nav-lbl">Arbre i Bosses</span>
+        </button>
+        <button class="nav-btn" data-view="stats">
+          <span class="nav-ico">📊</span>
+          <span class="nav-lbl">Progrés</span>
+        </button>
+        <button class="nav-btn" data-view="library">
+          <span class="nav-ico">📚</span>
+          <span class="nav-lbl">PDFs i Config</span>
+        </button>
+        <button class="nav-btn nav-btn-soon" data-view="impro" title="Pròximament v2.0">
+          <span class="nav-ico">🎷</span>
+          <span class="nav-lbl">Impro <em class="badge-soon">v2</em></span>
+        </button>
+      </div>
+      <div class="nav-footer">
+        <div class="pdf-status-pill" id="nav-pdf-status">0/6 PDFs carregats</div>
+      </div>
+    </nav>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <!-- ==================== VIEW 1: AVUI (GENERADOR DE RUTINES) ==================== -->
+      <section id="view-today" class="view active">
+        <header class="view-header">
+          <div>
+            <h1>Sessió d'Avui</h1>
+            <p class="subtitle">Tria el mode, ajusta el temps i puja al faristol sense perdre temps decidint.</p>
+          </div>
+          <div class="mode-switch" role="tablist">
+            <button class="mode-tab active" data-mode="lab">Laboratori a la Carta</button>
+            <button class="mode-tab" data-mode="fiveweeks">Campanya 5 Semanes</button>
+          </div>
+        </header>
+
+        <!-- Mode A: Laboratori a la Carta -->
+        <div id="panel-lab" class="panel-block">
+          <div class="config-grid">
+            <div class="card config-card">
+              <label class="field-label">1. Temps disponible</label>
+              <div class="chip-row" id="duration-chips">
+                <button class="chip" data-val="20">20 min</button>
+                <button class="chip active" data-val="35">35 min</button>
+                <button class="chip" data-val="50">50 min</button>
+                <button class="chip" data-val="75">75 min</button>
+              </div>
+            </div>
+
+            <div class="card config-card">
+              <label class="field-label">2. Focus del dia</label>
+              <div class="chip-row" id="focus-chips">
+                <button class="chip active" data-val="equilibrat">Equilibrat</button>
+                <button class="chip" data-val="so">So i Aire</button>
+                <button class="chip" data-val="flexibilitat">Flexibilitat</button>
+                <button class="chip" data-val="agilitat">Dits / Agilitat</button>
+                <button class="chip" data-val="picat">Picat</button>
+                <button class="chip" data-val="estudis">Estudis Finals</button>
+              </div>
+            </div>
+
+            <div class="card config-card">
+              <label class="field-label">3. Estat del llavi / Fase</label>
+              <div class="chip-row" id="lip-chips">
+                <button class="chip active" data-val="reentry">🌱 Tornant de zero</button>
+                <button class="chip" data-val="peak">🔥 A tope</button>
+                <button class="chip" data-val="recovery">🧊 Recuperació</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="action-bar">
+            <button class="btn btn-secondary" id="btn-regenerate">🎲 Regenerar rutina</button>
+            <button class="btn btn-primary btn-lg" id="btn-start-lab">🎼 Començar al Faristol</button>
+          </div>
+
+          <div class="routine-summary" id="lab-routine-summary"></div>
+          <div class="routine-list" id="lab-routine-list"></div>
+        </div>
+
+        <!-- Mode B: Campanya 5 Semanes -->
+        <div id="panel-fiveweeks" class="panel-block hidden">
+          <div class="card fw-controls">
+            <div class="fw-weeks">
+              <label class="field-label">Setmana del programa (Benjamín Moreno)</label>
+              <div class="chip-row" id="fw-week-chips">
+                <button class="chip active" data-week="1">Setmana 1</button>
+                <button class="chip" data-week="2">Setmana 2</button>
+                <button class="chip" data-week="3">Setmana 3</button>
+                <button class="chip" data-week="4">Setmana 4</button>
+                <button class="chip" data-week="5">Setmana 5</button>
+              </div>
+            </div>
+            <div class="fw-dose">
+              <label class="field-label">Dosi diària</label>
+              <div class="chip-row" id="fw-dose-chips">
+                <button class="chip active" data-dose="reentry">🌱 Re-entrada (~30 min)</button>
+                <button class="chip" data-dose="full">🏆 Completa (~60 min)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card fw-header-card" id="fw-week-info"></div>
+
+          <details class="card warmup-drawer">
+            <summary>🧘 Checklist d'Escalfament Corporal (15 passos) <span id="warmup-count" class="pill-muted">0/15</span></summary>
+            <div class="warmup-grid" id="fw-warmup-list"></div>
+            <button class="btn btn-ghost btn-sm" id="btn-reset-warmup">Reiniciar checklist</button>
+          </details>
+
+          <div class="action-bar">
+            <button class="btn btn-primary btn-lg" id="btn-start-fw">🎼 Començar Sessió al Faristol</button>
+          </div>
+
+          <div class="routine-list" id="fw-step-list"></div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 2: FARISTOL (PRACTICE STAND) ==================== -->
+      <section id="view-stand" class="view view-stand">
+        <div class="stand-topbar">
+          <div class="stand-ex-info">
+            <div class="stand-badges">
+              <span class="badge badge-accent" id="stand-step-counter">1 / 4</span>
+              <span class="badge" id="stand-pillar-badge">Tècnica</span>
+              <span class="badge badge-muted" id="stand-book-badge">Llibre</span>
+            </div>
+            <h2 id="stand-ex-title">Cap exercici actiu</h2>
+            <p class="stand-note" id="stand-ex-note">Genera una rutina a "Avui" o tria qualsevol exercici de l'Arbre.</p>
+          </div>
+          <div class="stand-nav-controls">
+            <button class="btn btn-ghost btn-sm" id="btn-prev-ex" title="Exercici anterior">⏮ Anterior</button>
+            <button class="btn btn-secondary btn-sm" id="btn-next-ex" title="Següent exercici (Shift+→)">Següent ⏭</button>
+            <button class="btn btn-ghost btn-sm" id="btn-fullscreen" title="Pantalla completa">⛶</button>
+          </div>
+        </div>
+
+        <!-- Variation / Key / Fragment quick strip -->
+        <div class="stand-meta-bar" id="stand-meta-bar">
+          <div class="meta-group">
+            <label>Variació:</label>
+            <select id="stand-variation-select"></select>
+          </div>
+          <div class="meta-group" id="stand-key-group">
+            <label>Tonalitat:</label>
+            <select id="stand-key-select"></select>
+          </div>
+          <div class="meta-group hidden" id="stand-fragment-group">
+            <label>Fragment:</label>
+            <select id="stand-fragment-select"></select>
+          </div>
+          <div class="meta-group pdf-controls-inline">
+            <button class="btn-icon" id="pdf-prev" title="Pàgina anterior (←)">◀</button>
+            <span id="pdf-page-label">Pàg. —</span>
+            <button class="btn-icon" id="pdf-next" title="Pàgina següent (→)">▶</button>
+            <button class="btn-icon" id="pdf-zoom-out" title="Allunyar">−</button>
+            <button class="btn-icon" id="pdf-fit" title="Ajustar amplada">⤢</button>
+            <button class="btn-icon" id="pdf-zoom-in" title="Apropar">+</button>
+            <button class="btn-icon" id="pdf-rotate" title="Girar 90°">↻</button>
+            <button class="btn btn-ghost btn-xs" id="pdf-save-override" title="Desa aquesta pàgina i rotació com a predeterminades per aquest exercici">📌 Fixar pàg.</button>
+          </div>
+        </div>
+
+        <!-- Sheet Music Canvas Area -->
+        <div class="stand-viewer-wrap" id="stand-viewer-wrap">
+          <div class="pdf-empty-state hidden" id="pdf-empty-state">
+            <div class="empty-card">
+              <div class="empty-icon">📄</div>
+              <h3 id="pdf-missing-title">Aquest PDF encara no està carregat en local</h3>
+              <p id="pdf-missing-desc">Arrossega el fitxer aquí o selecciona'l un sol cop. Es guardarà al teu navegador (100% offline).</p>
+              <label class="btn btn-primary">
+                Seleccionar PDF
+                <input type="file" id="stand-quick-upload" accept="application/pdf" hidden />
+              </label>
+            </div>
+          </div>
+          <div class="pdf-canvas-container" id="pdf-canvas-container">
+            <canvas id="pdf-canvas"></canvas>
+          </div>
+        </div>
+
+        <!-- Sticky Bottom Audio + 2-second Logger Dock -->
+        <div class="stand-dock">
+          <!-- Metronome Module -->
+          <div class="dock-section dock-metro">
+            <div class="metro-header">
+              <span class="dock-label">METRÒNOM <span class="beat-dots" id="beat-dots"></span></span>
+              <select id="metro-timesig" class="select-xs" title="Compàs">
+                <option value="4/4">4/4</option>
+                <option value="3/4">3/4</option>
+                <option value="2/4">2/4</option>
+                <option value="6/8">6/8</option>
+              </select>
+            </div>
+            <div class="metro-row">
+              <button class="btn btn-primary btn-metro-play" id="btn-metro-toggle" title="Espai">▶</button>
+              <button class="btn-icon" id="btn-bpm-m5">-5</button>
+              <button class="btn-icon" id="btn-bpm-m1">-1</button>
+              <input type="number" id="metro-bpm" class="bpm-input" min="30" max="240" value="80" />
+              <button class="btn-icon" id="btn-bpm-p1">+1</button>
+              <button class="btn-icon" id="btn-bpm-p5">+5</button>
+              <button class="btn btn-ghost btn-xs" id="btn-tap-tempo">Tap</button>
+            </div>
+            <div class="metro-modes">
+              <label class="toggle-mini"><input type="checkbox" id="chk-metro-prog" /> +2 BPM / 4 c.</label>
+              <label class="toggle-mini"><input type="checkbox" id="chk-metro-silent" /> Silenci 1/4</label>
+            </div>
+          </div>
+
+          <!-- Drone & Rest Module -->
+          <div class="dock-section dock-tools">
+            <div class="tool-block">
+              <span class="dock-label">DRONE (<span id="drone-transp-lbl">Sib</span>)</span>
+              <div class="tool-row">
+                <select id="drone-note" class="select-xs">
+                  <option value="C">Do</option><option value="C#">Do#</option>
+                  <option value="D">Re</option><option value="Eb">Mib</option>
+                  <option value="E">Mi</option><option value="F">Fa</option>
+                  <option value="F#">Fa#</option><option value="G">Sol</option>
+                  <option value="Ab">Lab</option><option value="A">La</option>
+                  <option value="Bb">Sib</option><option value="B">Si</option>
+                </select>
+                <button class="btn btn-secondary btn-xs" id="btn-drone-toggle" title="Tecla D">🔊 Drone</button>
+              </div>
+            </div>
+            <div class="tool-block">
+              <span class="dock-label">DESCANS <span id="rest-display" class="rest-time">00:35</span></span>
+              <div class="tool-row">
+                <button class="btn btn-secondary btn-xs" id="btn-rest-toggle" title="Tecla R">⏱ Descans</button>
+                <button class="btn btn-ghost btn-xs" id="btn-rest-5s" title="Pausa ràpida estil Colin">5s</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2-Second Logger -->
+          <div class="dock-section dock-logger">
+            <span class="dock-label">REGISTRE RÀPID (BPM NET ACTUAL)</span>
+            <div class="traffic-row">
+              <button class="btn-rate rate-green" data-rating="green" title="Sobrat! Puja objectiu després de 2 verds">🟢 Sobrat</button>
+              <button class="btn-rate rate-yellow" data-rating="yellow" title="Al límit: manté tempo">🟡 Al límit</button>
+              <button class="btn-rate rate-red" data-rating="red" title="Brut o fatigat: baixa marxa">🔴 Brut</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 3: ARBRE I BOSSES ==================== -->
+      <section id="view-tree" class="view">
+        <header class="view-header">
+          <div>
+            <h1>Arbre d'Habilitats i Bosses Finals</h1>
+            <p class="subtitle">Domina els pilars base per desbloquejar els 14 Estudis Característics, Estudis d'Estil i Etudes de Clarke.</p>
+          </div>
+          <label class="toggle-pill">
+            <input type="checkbox" id="chk-free-unlock" />
+            <span>Desbloquejar Bosses lliurement</span>
+          </label>
+        </header>
+
+        <div class="filter-tabs" id="tree-filter-tabs">
+          <button class="chip active" data-filter="all">Tots</button>
+          <button class="chip" data-filter="so">So i Aire</button>
+          <button class="chip" data-filter="flexibilitat">Flexibilitat</button>
+          <button class="chip" data-filter="agilitat">Agilitat</button>
+          <button class="chip" data-filter="picat">Picat</button>
+          <button class="chip" data-filter="estudis">👑 Bosses Finals</button>
+        </div>
+
+        <div id="tree-container" class="tree-container"></div>
+      </section>
+
+      <!-- ==================== VIEW 4: PROGRÉS I ESTADÍSTIQUES ==================== -->
+      <section id="view-stats" class="view">
+        <header class="view-header">
+          <div>
+            <h1>El Teu Progrés</h1>
+            <p class="subtitle">Perfil tècnic, evolució de velocitat neta i mapa de calor de les 12 tonalitats.</p>
+          </div>
+        </header>
+
+        <div class="kpi-grid" id="stats-kpis"></div>
+
+        <div class="charts-grid">
+          <div class="card chart-card">
+            <h3>Perfil Tècnic (Radar)</h3>
+            <div id="chart-radar" class="chart-box"></div>
+          </div>
+          <div class="card chart-card">
+            <div class="chart-card-head">
+              <h3>Evolució de BPM Nets</h3>
+              <select id="bpm-chart-select" class="select-sm"></select>
+            </div>
+            <div id="chart-bpm" class="chart-box"></div>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <h3>Mapa de Calor de les 12 Tonalitats</h3>
+          <p class="muted-sm">Detecta si sempre toques en Do/Fa/Sib i deixes oblidades Mi, Si o Fa#.</p>
+          <div id="chart-keys" class="keys-heatmap"></div>
+        </div>
+
+        <div class="card">
+          <h3>Historial Recent de Pràctica</h3>
+          <div id="history-list" class="history-list"></div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 5: BIBLIOTECA I CONFIGURACIÓ ==================== -->
+      <section id="view-library" class="view">
+        <header class="view-header">
+          <div>
+            <h1>Biblioteca Local de PDFs i Configuració</h1>
+            <p class="subtitle">Els teus PDFs no surten mai del dispositiu. Es guarden dins d'IndexedDB per funcionar 100% offline.</p>
+          </div>
+        </header>
+
+        <div class="card dropzone" id="bulk-dropzone">
+          <div class="dropzone-inner">
+            <div class="empty-icon">📂</div>
+            <h3>Arrossega els teus PDFs aquí (tots de cop o d'un en un)</h3>
+            <p class="muted-sm">L'app reconeix automàticament Arban Ortí, Dossier Masterclass, Cinco Semanas, Benterfa, Escales Arban 2 i Arban III.</p>
+            <label class="btn btn-primary">
+              Seleccionar fitxers PDF
+              <input type="file" id="bulk-pdf-input" accept="application/pdf" multiple hidden />
+            </label>
+          </div>
+        </div>
+
+        <div class="books-grid" id="books-grid"></div>
+
+        <div class="settings-grid">
+          <div class="card">
+            <h3>Calibratge i Trompeta</h3>
+            <div class="form-row">
+              <label>Afinació del Drone:</label>
+              <select id="setting-transpose">
+                <option value="Bb">Trompeta en Sib (Do escrit = Sib real)</option>
+                <option value="C">So real / Trompeta en Do</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label>Pàgina PDF del 1r Estudi Característic (Arban Ortí):</label>
+              <div class="inline-input-group">
+                <input type="number" id="setting-char-start" min="1" max="286" value="196" />
+                <button class="btn btn-secondary btn-sm" id="btn-apply-char-offset">Aplicar</button>
+              </div>
+            </div>
+            <div class="form-row">
+              <label>Dreceres al Faristol:</label>
+              <p class="muted-sm"><code>Espai</code> Metrònom · <code>← / →</code> Pàgina · <code>Shift+→</code> Següent exercici · <code>D</code> Drone · <code>R</code> Descans</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Sincronització i Còpia de Seguretat</h3>
+            <p class="muted-sm">Exporta el teu progrés (BPMs, desbloquejos, calibratges i historial) per passar-lo entre l'ordinador i la tablet.</p>
+            <div class="btn-row">
+              <button class="btn btn-secondary" id="btn-export-json">⬇ Exportar JSON</button>
+              <label class="btn btn-secondary">
+                ⬆ Importar JSON
+                <input type="file" id="import-json-input" accept="application/json" hidden />
+              </label>
+            </div>
+            <hr class="sep" />
+            <button class="btn btn-danger-ghost btn-sm" id="btn-reset-data">Reiniciar progrés (conservant els PDFs)</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW 6: IMPROVISACIÓ MODERNA (ROADMAP v2.0) ==================== -->
+      <section id="view-impro" class="view">
+        <header class="view-header">
+          <div>
+            <h1>Lab d'Improvisació Moderna <span class="badge badge-accent">Pròximament v2.0</span></h1>
+            <p class="subtitle">Arquitectura preparada per connectar la tècnica clàssica amb el llenguatge modern (funk, ska, pop, blues i jazz).</p>
+          </div>
+        </header>
+        <div class="impro-grid">
+          <div class="card">
+            <h3>🥁 Generador de Grooves i Progressions</h3>
+            <p>Bases sintetitzades en temps real (baix + acords + groove) amb xifrat americà ja transposat a <strong>Trompeta en Sib</strong>, tempo ajustable i bucle per compassos.</p>
+          </div>
+          <div class="card">
+            <h3>🎲 Reptes Creatius Guiats</h3>
+            <p>Restriccions concretes perquè no et quedis en blanc: <em>"només notes de la tríada"</em>, <em>"resol a la 3a/7a"</em>, <em>"pregunta-resposta de 2 compassos"</em> o <em>"motiu rítmic fix"</em>.</p>
+          </div>
+          <div class="card">
+            <h3>🔗 Pont directe amb els teus PDFs</h3>
+            <p>Connectarà els <strong>Modes Pentàfons</strong> de l'<em>Escales Arban 2</em> (ja indexats a la v1.0!) i el teu mètode de blues amb exercicis pràctics sobre bases reals.</p>
+            <button class="btn btn-primary btn-sm" id="btn-jump-pentafons">Practicar Modes Pentàfons ara →</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
