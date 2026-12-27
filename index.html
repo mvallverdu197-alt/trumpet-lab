@@ -4,9 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#0d1117" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
   <title>Trumpet Lab — Entrenador de Tècnica</title>
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
   <link rel="stylesheet" href="./css/styles.css" />
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 </head>
@@ -15,10 +18,10 @@
     <!-- Sidebar / Bottom Navigation -->
     <nav class="main-nav" aria-label="Navegació principal">
       <div class="brand">
-        <img src="./assets/icon.svg" alt="Trumpet Lab" class="brand-icon" />
+        <img src="./assets/icon-192.png" alt="Trumpet Lab" class="brand-icon" />
         <div class="brand-text">
           <span class="brand-name">Trumpet Lab</span>
-          <span class="brand-sub">v1.0 · Estudi &amp; Faristol</span>
+          <span class="brand-sub">v1.1 · Estudi &amp; Faristol</span>
         </div>
       </div>
       <div class="nav-links">
@@ -32,11 +35,11 @@
         </button>
         <button class="nav-btn" data-view="tree">
           <span class="nav-ico">🌳</span>
-          <span class="nav-lbl">Arbre i Bosses</span>
+          <span class="nav-lbl">Arbre i Finals</span>
         </button>
         <button class="nav-btn" data-view="stats">
           <span class="nav-ico">📊</span>
-          <span class="nav-lbl">Progrés</span>
+          <span class="nav-lbl">Stats i Log</span>
         </button>
         <button class="nav-btn" data-view="library">
           <span class="nav-ico">📚</span>
@@ -48,6 +51,7 @@
         </button>
       </div>
       <div class="nav-footer">
+        <button class="btn btn-primary btn-sm hidden" id="btn-install-pwa" style="width:100%;margin-bottom:8px">📲 Instal·lar App</button>
         <div class="pdf-status-pill" id="nav-pdf-status">0/6 PDFs carregats</div>
       </div>
     </nav>
@@ -88,7 +92,7 @@
                 <button class="chip" data-val="flexibilitat">Flexibilitat</button>
                 <button class="chip" data-val="agilitat">Dits / Agilitat</button>
                 <button class="chip" data-val="picat">Picat</button>
-                <button class="chip" data-val="estudis">Estudis Finals</button>
+                <button class="chip" data-val="estudis">Exercicis Finals</button>
               </div>
             </div>
 
@@ -277,16 +281,16 @@
         </div>
       </section>
 
-      <!-- ==================== VIEW 3: ARBRE I BOSSES ==================== -->
+      <!-- ==================== VIEW 3: ARBRE I EXERCICIS FINALS ==================== -->
       <section id="view-tree" class="view">
         <header class="view-header">
           <div>
-            <h1>Arbre d'Habilitats i Bosses Finals</h1>
+            <h1>Arbre d'Habilitats i Exercicis Finals</h1>
             <p class="subtitle">Domina els pilars base per desbloquejar els 14 Estudis Característics, Estudis d'Estil i Etudes de Clarke.</p>
           </div>
           <label class="toggle-pill">
             <input type="checkbox" id="chk-free-unlock" />
-            <span>Desbloquejar Bosses lliurement</span>
+            <span>Desbloquejar Exercicis Finals lliurement</span>
           </label>
         </header>
 
@@ -296,22 +300,35 @@
           <button class="chip" data-filter="flexibilitat">Flexibilitat</button>
           <button class="chip" data-filter="agilitat">Agilitat</button>
           <button class="chip" data-filter="picat">Picat</button>
-          <button class="chip" data-filter="estudis">👑 Bosses Finals</button>
+          <button class="chip" data-filter="estudis">👑 Exercicis Finals</button>
         </div>
 
         <div id="tree-container" class="tree-container"></div>
       </section>
 
-      <!-- ==================== VIEW 4: PROGRÉS I ESTADÍSTIQUES ==================== -->
+      <!-- ==================== VIEW 4: STATS I LOG DIARI ==================== -->
       <section id="view-stats" class="view">
         <header class="view-header">
           <div>
-            <h1>El Teu Progrés</h1>
-            <p class="subtitle">Perfil tècnic, evolució de velocitat neta i mapa de calor de les 12 tonalitats.</p>
+            <h1>Resum d'Stats i Log Diari</h1>
+            <p class="subtitle">Mètriques globals, evolució de velocitat neta, mapa de tonalitats i registre de cada dia que entres.</p>
           </div>
         </header>
 
         <div class="kpi-grid" id="stats-kpis"></div>
+
+        <!-- Executive Stats Summary + 28-Day Activity Calendar -->
+        <div class="charts-grid">
+          <div class="card chart-card" id="stats-summary-card">
+            <h3>Resum d'Entrenament</h3>
+            <div id="stats-summary-body"></div>
+          </div>
+          <div class="card chart-card">
+            <h3>Activitat dels Últims 28 Dies</h3>
+            <p class="muted-sm">Blau = dia que has entrat · Daurat = dia amb exercicis registrats.</p>
+            <div id="chart-activity" class="activity-cal"></div>
+          </div>
+        </div>
 
         <div class="charts-grid">
           <div class="card chart-card">
@@ -333,9 +350,20 @@
           <div id="chart-keys" class="keys-heatmap"></div>
         </div>
 
+        <!-- Daily Activity Log -->
         <div class="card">
-          <h3>Historial Recent de Pràctica</h3>
-          <div id="history-list" class="history-list"></div>
+          <div class="chart-card-head">
+            <div>
+              <h3>Log Diari (Dies que entres i què fas)</h3>
+              <p class="muted-sm">Registra automàticament cada dia que obres l'app i tots els blocs que completes.</p>
+            </div>
+            <div class="chip-row" id="log-filter-chips">
+              <button class="chip active" data-log-filter="all">Tots els dies</button>
+              <button class="chip" data-log-filter="7d">Últims 7 dies</button>
+              <button class="chip" data-log-filter="practiced">Només amb pràctica</button>
+            </div>
+          </div>
+          <div id="daily-log-list" class="daily-log-list"></div>
         </div>
       </section>
 
@@ -347,6 +375,14 @@
             <p class="subtitle">Els teus PDFs no surten mai del dispositiu. Es guarden dins d'IndexedDB per funcionar 100% offline.</p>
           </div>
         </header>
+
+        <div class="card android-banner" id="android-install-card">
+          <div>
+            <h3>📱 Instal·lar com a App a Android / Tablet</h3>
+            <p class="muted-sm">Obre aquesta web amb <strong>Chrome</strong> a Android → menú de 3 punts (<strong>⋮</strong>) → <strong>Afegir a la pantalla d'inici</strong> → <strong>Instal·lar aplicació</strong>. S'instal·larà com una app nativa a pantalla completa i offline.</p>
+          </div>
+          <button class="btn btn-primary btn-sm hidden" id="btn-install-pwa-lib">📲 Instal·lar ara</button>
+        </div>
 
         <div class="card dropzone" id="bulk-dropzone">
           <div class="dropzone-inner">
@@ -387,7 +423,7 @@
 
           <div class="card">
             <h3>Sincronització i Còpia de Seguretat</h3>
-            <p class="muted-sm">Exporta el teu progrés (BPMs, desbloquejos, calibratges i historial) per passar-lo entre l'ordinador i la tablet.</p>
+            <p class="muted-sm">Exporta el teu progrés (BPMs, desbloquejos, log diari i calibratges) per passar-lo entre l'ordinador i la tablet.</p>
             <div class="btn-row">
               <button class="btn btn-secondary" id="btn-export-json">⬇ Exportar JSON</button>
               <label class="btn btn-secondary">

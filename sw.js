@@ -1,9 +1,11 @@
-const CACHE_NAME = 'trumpet-lab-v1.0.0';
+const CACHE_NAME = 'trumpet-lab-v1.1.0';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './assets/icon.svg',
+  './assets/icon-192.png',
+  './assets/icon-512.png',
   './css/styles.css',
   './data/catalog.json',
   './js/storage.js',
@@ -35,15 +37,14 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request).then((res) => {
+    fetch(event.request)
+      .then((res) => {
         if (res && res.status === 200) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((c) => c.put(event.request, copy));
         }
         return res;
-      }).catch(() => cached);
-    })
+      })
+      .catch(() => caches.match(event.request))
   );
 });
